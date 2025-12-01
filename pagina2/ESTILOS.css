@@ -1,0 +1,43 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.botones {
+  margin: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 10px;
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+.btn:hover {
+  background-color: #005fa3;
+}
+
+.galeria img {
+  width: 220px;
+  height: auto;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.estilo1:hover {
+  transform: rotateY(15deg) scale(1.1);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
